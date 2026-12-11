@@ -1,0 +1,7 @@
+dist/
+.vercel
+.env*
+.DS_Store
+node_modules/
+qa/
+onboarding/progress.json
